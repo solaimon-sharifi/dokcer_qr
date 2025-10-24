@@ -55,7 +55,7 @@ PUT YOUR QR CODE IMAGE HERE
 
 2.  Add an image of viewing the log of successfully creating the QR code below.
 
-PUT YOUR LOG IMAGE HERE
+![QR creation log](./qr_creation_log.png)
 ## Lesson Video
 
 ## QR code generator (added)
