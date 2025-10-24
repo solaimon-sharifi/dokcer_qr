@@ -58,6 +58,25 @@ PUT YOUR QR CODE IMAGE HERE
 PUT YOUR LOG IMAGE HERE
 ## Lesson Video
 
+## QR code generator (added)
+
+This repository now includes a small QR generator script and an example QR that links to the GitHub profile https://github.com/solaimon-sharifi.
+
+Files added:
+- `generate_qr.py` — generate PNG QR codes from a username or URL.
+- `show_qr.py` — render the generated PNG in terminal as ASCII art for quick verification.
+- `github_solaimon-sharifi_qr.png` — example QR that points to the profile above.
+
+Quick usage (from the project root):
+
+```bash
+# using the included virtualenv (created locally in this session)
+.venv/bin/python generate_qr.py --username solaimon-sharifi --output github_solaimon-sharifi_qr.png
+.venv/bin/python show_qr.py
+```
+
+If you'd like these files committed to git and pushed, approve the commit and remote push step when prompted.
+
 1.  [Scaling and Backend Software Engineering](https://youtu.be/v3LxCmYQVS4)
 3.  [Docker and Cloud Computing Intro](https://youtu.be/FpeGzRkBycw)
 
